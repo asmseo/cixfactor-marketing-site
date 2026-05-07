@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(npm create *)",
+      "Bash(npx create-vite@latest . --template react)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(rm -f package.json vite.config.js index.html src/main.jsx)",
+      "Bash(rmdir src/components src/data src/styles src)",
+      "Bash(yes \"\")",
+      "Bash(npx create-next-app@latest . --ts --tailwind --eslint --app --src-dir --import-alias \"@/*\")"
+    ]
+  }
+}
