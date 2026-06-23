@@ -1,0 +1,24 @@
+{
+  "name": "cixfactor-studio",
+  "private": true,
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev":    "node -r ./scripts/load-env.cjs ./node_modules/.bin/sanity dev",
+    "start":  "node -r ./scripts/load-env.cjs ./node_modules/.bin/sanity start",
+    "build":  "node -r ./scripts/load-env.cjs ./node_modules/.bin/sanity build",
+    "deploy": "node -r ./scripts/load-env.cjs ./node_modules/.bin/sanity deploy"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "sanity": "^3.62.0",
+    "@sanity/icons": "^3.0.0",
+    "@sanity/vision": "^3.62.0",
+    "styled-components": "^6.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.3.0"
+  }
+}
